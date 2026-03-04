@@ -7,6 +7,9 @@
 .header{
     display: flex;
     gap:232.5px;
+    padding: 21.84px 0px;
+     margin: 0 165px;
+
 }
 
 .list ul{
@@ -23,9 +26,33 @@
 .icons ul{
     list-style-type: none;
     display: flex;
+  
     gap:24px;
 }
 
 a{
     text-decoration: none;
+}
+.collection-section{
+    display: flex;
+   flex-wrap: wrap;
+    gap:30px;
+    text-align: center;
+    
+    padding-top: 40px;
+    padding-bottom: 40px;
+    margin: 0 165px;
+    
+}
+.collection{
+    width: calc((100% - 90px)/4);
+    
+    
+}
+img{
+    width: 100%;
+}
+
+h2{
+    margin-top: 23px;
 }
