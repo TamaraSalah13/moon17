@@ -1,0 +1,31 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    
+}
+.header{
+    display: flex;
+    gap:232.5px;
+}
+
+.list ul{
+    list-style-type: none;
+    display: flex;
+    gap:60px;
+  
+}
+
+.list ul li a{
+      color:#3A3845;
+}
+
+.icons ul{
+    list-style-type: none;
+    display: flex;
+    gap:24px;
+}
+
+a{
+    text-decoration: none;
+}
